@@ -69,7 +69,7 @@ export default function Home() {
                     </span>
                     <div className="mt-4">
                         <p className="text-[12px] text-[#ABABAB] font-medium font-['Figtree']">
-                            By clicking "Get Started", you agree with Terms and
+                            By clicking Get Started, you agree with Terms and
                             Conditions, Privacy Policy, Subscription Terms
                         </p>
                         <p className="text-[10px] text-[#ABABAB] font-medium font-['Figtree'] mt-1">
