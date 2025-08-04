@@ -1,103 +1,94 @@
+"use client";
+import TopBar from "@/components/TopBar";
 import Image from "next/image";
+import Navbar from "@/components/Navbar";
 
 export default function Home() {
-  return (
-    <div className="font-sans grid grid-rows-[20px_1fr_20px] items-center justify-items-center min-h-screen p-8 pb-20 gap-16 sm:p-20">
-      <main className="flex flex-col gap-[32px] row-start-2 items-center sm:items-start">
-        <Image
-          className="dark:invert"
-          src="/next.svg"
-          alt="Next.js logo"
-          width={180}
-          height={38}
-          priority
-        />
-        <ol className="font-mono list-inside list-decimal text-sm/6 text-center sm:text-left">
-          <li className="mb-2 tracking-[-.01em]">
-            Get started by editing{" "}
-            <code className="bg-black/[.05] dark:bg-white/[.06] font-mono font-semibold px-1 py-0.5 rounded">
-              src/app/page.tsx
-            </code>
-            .
-          </li>
-          <li className="tracking-[-.01em]">
-            Save and see your changes instantly.
-          </li>
-        </ol>
+    return (
+        <div className="font-sans min-h-screen flex flex-col bg-[#010101] text-white">
+            {/* Top Banner */}
+            <TopBar />
 
-        <div className="flex gap-4 items-center flex-col sm:flex-row">
-          <a
-            className="rounded-full border border-solid border-transparent transition-colors flex items-center justify-center bg-foreground text-background gap-2 hover:bg-[#383838] dark:hover:bg-[#ccc] font-medium text-sm sm:text-base h-10 sm:h-12 px-4 sm:px-5 sm:w-auto"
-            href="https://vercel.com/new?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            <Image
-              className="dark:invert"
-              src="/vercel.svg"
-              alt="Vercel logomark"
-              width={20}
-              height={20}
-            />
-            Deploy now
-          </a>
-          <a
-            className="rounded-full border border-solid border-black/[.08] dark:border-white/[.145] transition-colors flex items-center justify-center hover:bg-[#f2f2f2] dark:hover:bg-[#1a1a1a] hover:border-transparent font-medium text-sm sm:text-base h-10 sm:h-12 px-4 sm:px-5 w-full sm:w-auto md:w-[158px]"
-            href="https://nextjs.org/docs?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            Read our docs
-          </a>
+            {/* Navbar */}
+            <Navbar />
+
+            {/* Hero Section */}
+            <main
+                className="flex flex-col-reverse md:flex-row items-center justify-between flex-1 max-w-6xl mx-auto w-full py-8 md:py-4 relative p-4"
+                style={{ top: "-40px" }}
+            >
+                {/* Left Content */}
+                <section className="flex-1 flex flex-col justify-center items-start relative z-10">
+                    <h1 className="font-bold text-[28px] md:text-[35px] leading-tight font-['Urbanist'] text-white">
+                        Want to Turn Social Media Into a Profitable Career?
+                    </h1>
+                    <h2 className="font-bold text-[22px] md:text-[35px] font-['Urbanist'] text-[#00E7F9] drop-shadow-[0_4px_4px_#FC004E] mb-5">
+                        Discover your way to success with Fametonic:
+                    </h2>
+                    <ul className="space-y-3">
+                        <li className="list-none font-semibold text-[16px] leading-[22px] font-['Figtree']">
+                            ✨ Start growing your influence right away—no
+                            waiting required!
+                        </li>
+                        <li className="list-none font-semibold text-[16px] leading-[22px] font-['Figtree']">
+                            ✨ Create viral TikToks and Reels step by step with
+                            easy-to-follow lessons.
+                        </li>
+                        <li className="list-none font-semibold text-[16px] leading-[22px] font-['Figtree']">
+                            ✨ Use a Personal AI Worker to boost your content.
+                        </li>
+                        <li className="list-none font-semibold text-[16px] leading-[22px] font-['Figtree']">
+                            ✨ Learn from expert-led courses designed for
+                            aspiring influencers.
+                        </li>
+                    </ul>
+                    <a
+                        href="#"
+                        className="mt-6 inline-flex items-center justify-center bg-[#FC004E] text-white font-bold text-base rounded-[10px] shadow-[2px_2px_10px_0px_#00E7F9] w-[313px] h-[40px] px-6"
+                    >
+                        GET STARTED
+                        <svg
+                            className="ml-2"
+                            width="20"
+                            height="20"
+                            viewBox="0 0 20 20"
+                            fill="none"
+                            xmlns="http://www.w3.org/2000/svg"
+                        >
+                            <path
+                                d="M7 5L12 10L7 15"
+                                stroke="white"
+                                strokeWidth="2"
+                                strokeLinecap="round"
+                                strokeLinejoin="round"
+                            />
+                        </svg>
+                    </a>
+                    <span className="text-xs font-['Figtree'] text-gray-300 mt-2 text-center">
+                        1-minute quiz for personalized insights
+                    </span>
+                    <div className="mt-4">
+                        <p className="text-[12px] text-[#ABABAB] font-medium font-['Figtree']">
+                            By clicking "Get Started", you agree with Terms and
+                            Conditions, Privacy Policy, Subscription Terms
+                        </p>
+                        <p className="text-[10px] text-[#ABABAB] font-medium font-['Figtree'] mt-1">
+                            Fametonic 2025 ©All Rights Reserved.
+                        </p>
+                    </div>
+                </section>
+
+                {/* Right Image */}
+                <div className="flex-1 relative aspect-[666/679] w-full max-w-[666px]">
+                    <Image
+                        src="/right-image.png"
+                        alt="FameTonic App Preview"
+                        fill
+                        className="object-cover rounded-xl z-0"
+                        priority
+                    />
+                </div>
+            </main>
         </div>
-      </main>
-      <footer className="row-start-3 flex gap-[24px] flex-wrap items-center justify-center">
-        <a
-          className="flex items-center gap-2 hover:underline hover:underline-offset-4"
-          href="https://nextjs.org/learn?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          <Image
-            aria-hidden
-            src="/file.svg"
-            alt="File icon"
-            width={16}
-            height={16}
-          />
-          Learn
-        </a>
-        <a
-          className="flex items-center gap-2 hover:underline hover:underline-offset-4"
-          href="https://vercel.com/templates?framework=next.js&utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          <Image
-            aria-hidden
-            src="/window.svg"
-            alt="Window icon"
-            width={16}
-            height={16}
-          />
-          Examples
-        </a>
-        <a
-          className="flex items-center gap-2 hover:underline hover:underline-offset-4"
-          href="https://nextjs.org?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          <Image
-            aria-hidden
-            src="/globe.svg"
-            alt="Globe icon"
-            width={16}
-            height={16}
-          />
-          Go to nextjs.org →
-        </a>
-      </footer>
-    </div>
-  );
+    );
 }
